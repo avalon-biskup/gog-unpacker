@@ -1,3 +1,5 @@
+// Copyright (C) 2026 avalon-biskup
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Reads a game's icon out of its installer, without unpacking it or going online.
 #import <Cocoa/Cocoa.h>
 

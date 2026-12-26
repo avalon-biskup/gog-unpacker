@@ -1,3 +1,5 @@
+// Copyright (C) 2026 avalon-biskup
+// SPDX-License-Identifier: GPL-3.0-or-later
 #import "Unpacker.h"
 
 #define FAIL(...) do { [self fail:[NSString stringWithFormat:__VA_ARGS__]]; return NO; } while (0)

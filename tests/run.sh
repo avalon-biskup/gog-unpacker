@@ -1,4 +1,6 @@
 #!/bin/bash
+# Copyright (C) 2026 avalon-biskup
+# SPDX-License-Identifier: GPL-3.0-or-later
 # Tests "build/GOG UNPACKER.app" with made-up GOG-style packages. Real Windows installers can be added:
 #   tests/run.sh GAME.exe DLC.exe
 cd "$(dirname "$0")/.."; BUNDLE="$PWD/build/GOG UNPACKER.app"; EXE=Contents/MacOS/gog-unpacker

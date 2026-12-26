@@ -1,4 +1,6 @@
 #!/bin/bash
+# Copyright (C) 2026 avalon-biskup
+# SPDX-License-Identifier: GPL-3.0-or-later
 # Builds "build/GOG UNPACKER.app": Intel (macOS 10.6+) and Apple silicon (macOS 11+).
 # Usage: build.sh [folder holding innoextract's bin/ and lib/]
 set -euo pipefail
@@ -17,7 +19,7 @@ lipo -create build/obj/x86_64 build/obj/arm64 -output "$C/MacOS/gog-unpacker"
 strip -x "$C/MacOS/gog-unpacker"
 
 cp Resources/Info.plist "$C/"; printf 'APPL????' > "$C/PkgInfo"
-cp Resources/AppIcon.icns "$C/Resources/"
+cp Resources/AppIcon.icns LICENSE "$C/Resources/"
 if [ -x "$INNO/bin/innoextract" ]; then
   cp -R "$INNO" "$C/Resources/innoextract"
   find "$C/Resources/innoextract" -type f \( -name '*.dylib' -o -name innoextract \) -exec codesign -f -s - -o runtime {} \; 2>/dev/null

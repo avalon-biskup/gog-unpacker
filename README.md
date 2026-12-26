@@ -12,6 +12,7 @@ Drop your `.pkg` and `.exe` files, click Extract, and play.
 ![Mac and Windows installers](https://img.shields.io/badge/installers-.pkg%20%2B%20.exe-A855F7)
 ![Works offline](https://img.shields.io/badge/works-offline-34C759)
 ![Size: 2.5 MB](https://img.shields.io/badge/size-2.5%20MB-FF9F0A)
+![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-8E8E93)
 
 <img src="docs/images/main.png" width="700" alt="The main window: two games are ready, a third is at 64 percent and a DLC is waiting">
 
@@ -189,10 +190,12 @@ The build refuses system calls newer than the oldest macOS listed above, but **t
 
 </details>
 
-## Credits
+## Credits and license
 
 - [innoextract](https://constexpr.org/innoextract/) by Daniel Scharrer opens the Windows installers. It's built with [Boost](https://www.boost.org) and [XZ Utils](https://tukaani.org/xz/); their licenses are in `vendor/innoextract/licenses`.
 - Inspired by **pkg2app** 1.0.5, a small app that is no longer online.
+
+Licensed under [GPL-3.0-or-later](LICENSE).
 
 GOG is a trademark of GOG sp. z o.o. This project is not affiliated with GOG, CD PROJEKT, Apple or CodeWeavers.
 

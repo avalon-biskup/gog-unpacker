@@ -1,3 +1,5 @@
+// Copyright (C) 2026 avalon-biskup
+// SPDX-License-Identifier: GPL-3.0-or-later
 // The purple glass look. Uses the system's Liquid Glass where there is one (macOS 26), else draws something close.
 #import <Cocoa/Cocoa.h>
 

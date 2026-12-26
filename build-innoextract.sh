@@ -1,4 +1,6 @@
 #!/bin/bash
+# Copyright (C) 2026 avalon-biskup
+# SPDX-License-Identifier: GPL-3.0-or-later
 # Builds vendor/innoextract from the official sources: Intel (macOS 10.7+) and Apple silicon (macOS 11+),
 # everything static except the system's own libraries. Needs Xcode, cmake and an internet connection.
 # Usage: build-innoextract.sh [work folder]

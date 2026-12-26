@@ -1,3 +1,5 @@
+// Copyright (C) 2026 avalon-biskup
+// SPDX-License-Identifier: GPL-3.0-or-later
 #import "XarScripts.h"
 #include <zlib.h>
 #include <libkern/OSByteOrder.h>

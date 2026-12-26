@@ -14,6 +14,7 @@
 	<key>CFBundleVersion</key><string>1.0</string>
 	<key>LSMinimumSystemVersionByArchitecture</key>
 	<dict><key>x86_64</key><string>10.6</string><key>arm64</key><string>11.0</string></dict>
+	<key>NSHumanReadableCopyright</key><string>© 2026 avalon-biskup. GPL-3.0-or-later.</string>
 	<key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
 	<key>NSPrincipalClass</key><string>NSApplication</string>
 	<key>NSHighResolutionCapable</key><true/>

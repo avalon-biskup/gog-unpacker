@@ -1,3 +1,5 @@
+// Copyright (C) 2026 avalon-biskup
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Locates the installer "Scripts" archive inside a flat .pkg (a xar file).
 #import <Foundation/Foundation.h>
 

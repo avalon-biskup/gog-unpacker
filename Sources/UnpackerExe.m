@@ -1,3 +1,5 @@
+// Copyright (C) 2026 avalon-biskup
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Windows installers. GOG builds them with Inno Setup; the bundled innoextract unpacks them
 // without Wine, checking every file against the checksum stored in the installer.
 #import "UnpackerPrivate.h"

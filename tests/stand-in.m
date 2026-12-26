@@ -1,3 +1,5 @@
+// Copyright (C) 2026 avalon-biskup
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Stands in for innoextract in tests. A fake "installer" is a text file: title, game id, root game id,
 // folder with the files, and optionally "missing", "slow" or "escape" (tries to break out of the sandbox).
 #import <Foundation/Foundation.h>

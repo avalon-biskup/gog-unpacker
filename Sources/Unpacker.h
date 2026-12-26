@@ -1,3 +1,5 @@
+// Copyright (C) 2026 avalon-biskup
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Unpacks one GOG installer: a macOS .pkg or a Windows setup .exe. Runs synchronously; call it from a background thread.
 #import <Foundation/Foundation.h>
 
