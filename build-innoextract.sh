@@ -29,7 +29,7 @@ for target in x86_64:10.7 arm64:11.0; do
   arch=${target%%:*}; min=${target##*:}; P="$WORK/$arch"
   # Refuse anything newer than the oldest macOS we support, also when cmake probes for functions.
   F="-arch $arch -mmacosx-version-min=$min -isysroot $SDK -Os -fvisibility=hidden -ffunction-sections -Werror=unguarded-availability -Werror=unguarded-availability-new"
-  common=(-DCMAKE_OSX_ARCHITECTURES=$arch -DCMAKE_OSX_DEPLOYMENT_TARGET=$min -DCMAKE_BUILD_TYPE=MinSizeRel
+  common=(-DCMAKE_OSX_ARCHITECTURES=$arch -DCMAKE_OSX_DEPLOYMENT_TARGET=$min -DCMAKE_BUILD_TYPE=MinSizeRel -DCMAKE_SKIP_RPATH=ON
           -DCMAKE_POLICY_VERSION_MINIMUM=3.5 "-DCMAKE_C_FLAGS=$F" "-DCMAKE_CXX_FLAGS=$F" -DCMAKE_IGNORE_PREFIX_PATH="/opt/homebrew;/usr/local")
   cmake -S "$WORK/xz-5.8.5" -B "$P/xz" "${common[@]}" -DBUILD_SHARED_LIBS=OFF -DXZ_THREADS=no -DXZ_NLS=OFF -DCMAKE_INSTALL_PREFIX="$P/root" > "$P.xz.log" 2>&1
   cmake --build "$P/xz" --target liblzma -j$JOBS >> "$P.xz.log" 2>&1
