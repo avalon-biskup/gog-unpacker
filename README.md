@@ -74,6 +74,12 @@ When a game is already there, you choose whether to **replace** or **skip** it. 
 
 ## Install
 
+1. Download **GOG-UNPACKER-1.0.zip** from the [latest release](https://github.com/avalon-biskup/gog-unpacker/releases/latest) and open it.
+2. Move **GOG UNPACKER** to your Applications folder and open it.
+3. macOS will refuse the first time, because the app isn't notarized by Apple. Go to **System Settings → Privacy & Security**, scroll down and click **Open Anyway**. On macOS 14 and earlier, you can right-click the app and choose **Open** instead.
+
+### Or build it yourself
+
 You need a Mac with **Xcode**. In the folder of this project, run:
 
 ```bash
