@@ -190,10 +190,20 @@ typedef enum { JobWaiting, JobRunning, JobDone, JobFailed, JobStopped } JobState
     return m;
 }
 
+- (void)showAbout:(id)sender {
+    NSString *address = @"github.com/avalon-biskup/gog-unpacker";
+    NSMutableParagraphStyle *centered = [[[NSMutableParagraphStyle alloc] init] autorelease];
+    [centered setAlignment:NSCenterTextAlignment];
+    NSDictionary *look = [NSDictionary dictionaryWithObjectsAndKeys:[NSURL URLWithString:[@"https://" stringByAppendingString:address]], NSLinkAttributeName,
+                          [NSFont systemFontOfSize:11], NSFontAttributeName, centered, NSParagraphStyleAttributeName, nil];
+    NSAttributedString *link = [[[NSAttributedString alloc] initWithString:address attributes:look] autorelease];
+    [NSApp orderFrontStandardAboutPanelWithOptions:[NSDictionary dictionaryWithObjectsAndKeys:link, @"Credits", @"", @"Version", nil]];
+}
+
 - (void)buildMenu {
     NSMenu *bar = [[[NSMenu alloc] initWithTitle:@""] autorelease];
     NSMenu *app = [self submenu:@"GOG UNPACKER" of:bar];
-    [self item:@"About GOG UNPACKER" action:@selector(orderFrontStandardAboutPanel:) key:@"" target:nil in:app];
+    [self item:@"About GOG UNPACKER" action:@selector(showAbout:) key:@"" target:self in:app];
     [app addItem:[NSMenuItem separatorItem]];
     [self item:@"Hide GOG UNPACKER" action:@selector(hide:) key:@"h" target:nil in:app];
     [[self item:@"Hide Others" action:@selector(hideOtherApplications:) key:@"h" target:nil in:app]
